@@ -1,0 +1,1 @@
+export const phoneRegex = /^[+]?[-()\s\d]{7,20}$/;
